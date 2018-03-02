@@ -1,1 +1,3 @@
 Wir veranstalten regelmäßige offene Organisationstreffen, die über ein browserbasiertes Videokommunikationstool abgewickelt werden. Hier findest du die Dokumentation der vergangenen Calls. Wann der nächste Call stattfindet, steht [hier](https://hackmd.io/OwEwxsAswJwEYFoBMAGSAzBkCmNIIA4BGAVgDYEYiQSU0k4ykyg=?both#). 
+
+* [1.-Call-am-12.02.](https://github.com/fablabcb/openbookscanner/wiki/1.-Call-am-12.02.)
