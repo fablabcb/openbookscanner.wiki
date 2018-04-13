@@ -11,11 +11,12 @@ Ich möchte mehrere Seiten eines Buches Scannen.
 1. Ich lege ein Buch auf den Scanner
 2. Ich scanne eine Seite (vorn+hinten)
 3. Ich wähle aus, wie viele Seiten ich Scannen möchte, einschließlich dieser.
-4. Ich drücke auf "Scan!"
-5. Der Scanner scannt immer weiter. Ich sehe, wie viele Seiten schon gescannt wurden.
-6. Ich kann das Buch benennen.
-7. Der Scanner ist fertig.
-8. Ich kann es mir unter einer URL runterladen/per E-Mail bekommen.
+4. Ich sehe, dass ich noch einen USB-Stick reinstecken muss.
+5. Ich drücke auf "Scan!"
+6. Der Scanner scannt immer weiter. Ich sehe, wie viele Seiten schon gescannt wurden.
+7. Ich kann das Buch benennen.
+8. Der Scanner ist fertig. Ich sehe, dass ich den USB-Stick abziehen kann.
+9. Ich ziehe den USB-Stick ab. Ich finde dort die Datei, die ich eingegeben habe.
 
 ## (2) Einstellen
 
