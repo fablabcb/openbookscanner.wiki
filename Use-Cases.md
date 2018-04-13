@@ -8,11 +8,13 @@ So möchte ich den Buchscanner im laufenden Betrieb benutzen.
 
 ### (1.1) Einen Scan ausführen
 
+Ich möchte mehrere Seiten eines Buches Scannen.
+
 1. Ich lege ein Buch auf den Scanner
-2. Ich teste eine Seite
-3. Ich wähle aus, wie viele Seiten ich Scannen möchte
+2. Ich scanne eine Seite (vorn+hinten)
+3. Ich wähle aus, wie viele Seiten ich Scannen möchte, einschließlich dieser.
 4. Ich drücke auf "Scan!"
-5. Der Scanner scannt immer weiter.
+5. Der Scanner scannt immer weiter. Ich sehe, wie viele Seiten schon gescannt wurden.
 6. Ich kann das Buch benennen.
 7. Der Scanner ist fertig.
 8. Ich kann es mir unter einer URL runterladen/per E-Mail bekommen.
