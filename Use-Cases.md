@@ -1,0 +1,41 @@
+# Use-Cases
+
+Diese Arten der Interaktion sind mit dem Buchscanner möglich bzw. Wünschenswert.
+
+## (1) Benutzung
+
+So möchte ich den Buchscanner im laufenden Betrieb benutzen.
+
+### (1.1) Einen Scan ausführen
+
+1. Ich lege ein Buch auf den Scanner
+2. Ich teste eine Seite
+3. Ich wähle aus, wie viele Seiten ich Scannen möchte
+4. Ich drücke auf "Scan!"
+5. Der Scanner scannt immer weiter.
+6. Ich kann das Buch benennen.
+7. Der Scanner ist fertig.
+8. Ich kann es mir unter einer URL runterladen/per E-Mail bekommen.
+
+## (2) Einstellen
+
+Der Scanner hat mehrere Einstellungen.
+
+### (2.1) Scaneinheiten ordnen
+
+Ich möchte sagen, welcher Scanner welche Seite scannt (gerade/ungerade).
+
+1. Ich gehe auf Einstellungen
+2. Ich mache einen Probe-Scan.
+3. Ich sehe die beiden Bilder.
+4. Ich wähle aus, welches das erste Bild ist.
+
+### (2.2) Bereich auswählen
+
+Ich möchte auswählen, welcher Bereich für mein Buch wichtig ist.
+
+1. Ich gehe auf Einstellungen
+2. Ich mache einen Probe-Scan.
+3. Ich sehe die beiden Bilder.
+4. Ich wähle aus, welcher Bereich in das fertige Buch überführt werden soll.
+
