@@ -1,5 +1,3 @@
-# Use-Cases
-
 Diese Arten der Interaktion sind mit dem Buchscanner möglich bzw. Wünschenswert.
 
 ## (1) Benutzung
