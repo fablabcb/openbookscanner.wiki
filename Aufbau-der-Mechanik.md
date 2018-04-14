@@ -1,0 +1,3 @@
+Die Zeichnung muss überarbeitet werden, da teilweise Verbinundungen nicht auftauchen. Die Einzelteile sollen getrennt gezeichnet werden, um so die Bohrungen oder zu erstellenden Gewinde besser erkennen zu können. Weiterhin wird es eine Einteilung in Baugruppen geben, so das ein Nachbau leichter möglich ist. Ein Einfügen von Nutensteinen in bereits geschlossene Profile ist nicht möglich.
+
+Winkel mit einem Loch benötigen das Befestigungsmaterial, da sie ansonsten flach auf dem Profil aufliegen und nicht arretiert werden können. 
