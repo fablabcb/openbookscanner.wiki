@@ -9,5 +9,5 @@ Wir möchten die Dokumentation des mäqädat-Scanners vervollständigen und ihn 
 ## Related Work
 
 - [Linear Book Scanner](https://linearbookscanner.org/updates/)
-  - [Michgan Liniar Book Scanner](https://github.com/wrightsh/Michigan-Linear-Book-Scanner)
+  - [Michgan Liniar Book Scanner](https://github.com/wrightsh/Michigan-Linear-Book-Scanner) (GitHub + Code)
 
