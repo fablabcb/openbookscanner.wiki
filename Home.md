@@ -8,6 +8,7 @@ Wir möchten die Dokumentation des mäqädat-Scanners vervollständigen und ihn 
 
 ## Related Work
 
+- [Libre Flip](https://github.com/Libreflip)
 - [Linear Book Scanner](https://linearbookscanner.org/updates/)
   - [Michgan Liniar Book Scanner](https://github.com/wrightsh/Michigan-Linear-Book-Scanner) (GitHub + Code)
 
